@@ -9,9 +9,11 @@
 <body>
 <header>
 <span class="brand">P2CLGames</span>
+<span class="menus">
 <label class="lang"><span class="sr">Language</span>
 <select id="lang" aria-label="Language / 언어 / 言語"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option></select>
 </label>
+</span>
 </header>
 <main>
 <article lang="en">
@@ -394,25 +396,41 @@
 <script>
 (function () {
   var titles = {"en":"P2CLGames Terms of Service","ko":"P2CLGames 서비스 이용약관","ja":"P2CLGames サービス利用規約"};
+  var dates = [""];
+  var ui = {"en":{"version":"Effective date","current":"(current)"},"ko":{"version":"시행일","current":"(현재)"},"ja":{"version":"施行日","current":"（現行）"}};
   var select = document.getElementById('lang');
-  function show(code) {
+  var ver = document.getElementById('ver');
+  var lang = 'en', v = dates[0];
+  function show(code, date) {
     if (!titles[code]) code = 'en';
-    document.querySelectorAll('article').forEach(function (a) { a.hidden = a.lang !== code; });
+    if (dates.indexOf(date) < 0) date = dates[0];
+    lang = code; v = date;
+    document.querySelectorAll('article').forEach(function (a) { a.hidden = a.lang !== code || (a.dataset.v || '') !== date; });
     document.documentElement.lang = code;
     document.title = titles[code];
     select.value = code;
-    return code;
+    if (ver) {
+      ver.setAttribute('aria-label', ui[code].version);
+      Array.prototype.forEach.call(ver.options, function (o, i) { o.textContent = ui[code].version + ' ' + o.value + (i ? '' : ' ' + ui[code].current); });
+      ver.value = date;
+    }
+  }
+  function remember() {
+    var url = new URL(location.href);
+    url.searchParams.set('lang', lang);
+    if (v !== dates[0]) url.searchParams.set('v', v); else url.searchParams.delete('v');
+    history.replaceState(null, '', url);
   }
   var saved = null;
   try { saved = localStorage.getItem('p2cl-legal-lang'); } catch (e) {}
-  show(new URLSearchParams(location.search).get('lang') || saved || 'en');
+  var q = new URLSearchParams(location.search);
+  show(q.get('lang') || saved || 'en', q.get('v') || dates[0]);
   select.addEventListener('change', function () {
-    var code = show(select.value);
-    try { localStorage.setItem('p2cl-legal-lang', code); } catch (e) {}
-    var url = new URL(location.href);
-    url.searchParams.set('lang', code);
-    history.replaceState(null, '', url);
+    show(select.value, v);
+    try { localStorage.setItem('p2cl-legal-lang', lang); } catch (e) {}
+    remember();
   });
+  if (ver) ver.addEventListener('change', function () { show(lang, ver.value); remember(); });
 })();
 </script>
 </body>
