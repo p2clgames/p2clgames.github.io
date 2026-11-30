@@ -18,18 +18,18 @@ The Application does not use artificial intelligence (AI) technologies to proces
 P2CL may use the information you provide to contact you from time to time to provide you with important information, required notices and marketing promotions.
 For a better experience while using the Application, P2CL may ask you to provide certain personally identifiable information. The information that P2CL requests will be retained and used as described in this privacy policy.
 
-## Information Stored on Our Game Server (Animal Block Jam, Toss version)
+## Information Stored on Our Game Server (Animal Block Jam)
 
-Animal Block Jam running in the Toss app (Apps in Toss) stores the information below on the Company's game server to keep your game progress and to check payments. We do not receive your Toss account details such as your name, phone number or email.
+Animal Block Jam stores the information below on the Company's game server to keep your game progress and to check payments. We do not receive account details such as your name, phone number or email.
 
 **What we collect**
 
-- Toss user key: an identifier Toss issues for this game only. The Company cannot learn your name or contact details from it.
+- Sign-in identifier: in the Toss version, a user key Toss issues for this game only; in the Google Play version, a random account number our game server creates when you first play, and, if you link your Google account, a Google account identifier. The Company cannot learn your name or contact details from it.
 - Game progress: the saved data, such as levels cleared, coins, items, stars and decorations
-- Play records: level starts, clears and fails, coins and items earned and used, ads watched, purchases, event participation, errors, and when each happened
-- Payment records: the Toss order number, the product bought, the payment status and when the product was given
+- Payment records: the store's order number (for Google Play, including the purchase token), the product bought, the payment status and when the product was given
 - The game version and the store the game was run from
 - Server access records (such as IP address)
+- Play records (Toss version only): level starts, clears and fails, coins and items earned and used, ads watched, purchases, event participation, errors, and when each happened
 
 **Why we use it**
 
@@ -37,14 +37,16 @@ Animal Block Jam running in the Toss app (Apps in Toss) stores the information b
 - To check payments, to prevent one payment from being given twice, and to stop products from being given for someone else's payment
 - To answer your inquiries (for example, checking missing coins or items), to analyze errors and to improve the game
 
+Information stored on our game server is used only to run the game and never for ads.
+
 **How long we keep it**
 
 - Play records: deleted automatically 90 days after they are collected
 - Server access records: kept for up to 7 days, then deleted automatically
-- Toss user key and game progress: until you ask us to delete them or the service ends
+- Sign-in identifier and game progress: until you ask us to delete them or the service ends
 - Payment records: 5 years, as required by the Korean Act on the Consumer Protection in Electronic Commerce
 
-In the Toss version, the sign-in identifier, payments and ads are provided by Viva Republica Inc. (Toss). Information that Toss processes for them is covered by Toss's privacy policy.
+Sign-in, payments and ads are provided by Viva Republica Inc. (Toss) in the Toss version; account linking, payments and ads are provided by Google in the Google Play version. Information each company processes for them is covered by that company's privacy policy.
 
 ## Processors and Transfers Abroad
 
@@ -56,7 +58,7 @@ The Company has entrusted the operation of its game server and database to the p
 - When and how: sent over an encrypted network (HTTPS) each time you play the game
 - Purpose: running the game server and database
 - Retention: the same as “How long we keep it” above
-- How to refuse, and what happens: the transfer is necessary to run the game server. To refuse it, stop using the Toss version and ask us to delete your data at the contact below. Once deleted, your progress can no longer be restored from the server.
+- How to refuse, and what happens: the transfer is necessary to run the game server. To refuse it, stop using the game and ask us to delete your data at the contact below. Once deleted, your progress can no longer be restored from the server.
 
 ## Third Party Access
 
@@ -88,7 +90,7 @@ You may ask at any time to see, correct or delete your personal information, or 
 ## Children
 
 Some P2CL games can be played by people of all ages, including children. P2CL does not ask children for personally identifiable information such as their name, contact details or location.
-In the Google Play and ONE store versions, ads are requested with child-directed settings, so only ads rated for general audiences are shown, without personalized ads.
+In the Google Play and ONE store versions, ads are requested with child-directed settings, so only ads rated for general audiences are shown, without personalized ads. The identifiers stored on our game server are used only to run the game, such as saving progress and checking payments, and never for ads or for building user profiles.
 If we learn that a child's personal information has been collected in a way this policy does not allow, we will delete it from our servers immediately. If you are a parent or guardian and you know that your child has provided us with personal information, please contact us at p2clgames@gmail.com so that we can take the necessary action.
 
 ## Security
