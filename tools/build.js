@@ -109,7 +109,7 @@ ${dateMenu}<label class="lang"><span class="sr">${UI.en.language}</span>
 <main>
 ${articles}
 </main>
-<footer>© P2CLGames · <a href="mailto:p2clgames@gmail.com">p2clgames@gmail.com</a></footer>
+<footer>© P2CLGames · <a href="mailto:p2clgames@p2clgames.com">p2clgames@p2clgames.com</a></footer>
 <script>
 (function () {
   var titles = ${JSON.stringify(titles)};

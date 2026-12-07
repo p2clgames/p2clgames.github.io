@@ -109,7 +109,7 @@
 ④ 本規約に関するお問い合わせは、下記のカスタマーサポートのメールアドレスで受け付けます。
 
 - 運営者：P2CLGames
-- メール：p2clgames@gmail.com
+- メール：p2clgames@p2clgames.com
 
 ---
 
@@ -196,7 +196,7 @@
 ④ 返金に関するお問い合わせは、下記のカスタマーサポートのメールアドレスで受け付けます。
 
 - 運営者：P2CLGames
-- メール：p2clgames@gmail.com
+- メール：p2clgames@p2clgames.com
 
 ---
 
