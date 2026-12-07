@@ -99,7 +99,7 @@ ${d.body}
 </head>
 <body>
 <header>
-<span class="brand">P2CLGames</span>
+<a class="brand" href="https://p2clgames.com/">P2CLGames</a>
 <span class="menus">
 ${dateMenu}<label class="lang"><span class="sr">${UI.en.language}</span>
 <select id="lang" aria-label="Language / 언어 / 言語">${options}</select>
