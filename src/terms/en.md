@@ -109,7 +109,7 @@ These Terms of Service set out the rights, obligations and responsibilities of P
 ④ Inquiries about these Terms can be sent to the customer support email below.
 
 - Operator: P2CLGames
-- Email: p2clgames@gmail.com
+- Email: p2clgames@p2clgames.com
 
 ---
 
@@ -196,7 +196,7 @@ These Terms of Service set out the rights, obligations and responsibilities of P
 ④ Refund inquiries can be sent to the customer support email below.
 
 - Operator: P2CLGames
-- Email: p2clgames@gmail.com
+- Email: p2clgames@p2clgames.com
 
 ---
 

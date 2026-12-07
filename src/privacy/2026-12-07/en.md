@@ -123,17 +123,17 @@ You can easily stop all collection of information by uninstalling the app. Use t
 
 ## Data Retention Policy
 
-The Company retains the data you provide for as long as you use the app and for a reasonable time thereafter. Information stored on our game server is kept for the periods given in “Information Stored on Our Game Server” above. If you would like the data you provided through the app to be deleted, please contact us at p2clgames@gmail.com and we will respond within a reasonable time.
+The Company retains the data you provide for as long as you use the app and for a reasonable time thereafter. Information stored on our game server is kept for the periods given in “Information Stored on Our Game Server” above. If you would like the data you provided through the app to be deleted, please contact us at p2clgames@p2clgames.com and we will respond within a reasonable time.
 
 ## Your Rights
 
-You may ask at any time to see, correct or delete your personal information, or to stop its processing. Send your request to p2clgames@gmail.com and we will handle it and tell you the result within 10 days. We may ask for information needed to confirm that the request is yours. Information the law requires us to keep (such as payment records) may not be deleted until that period ends.
+You may ask at any time to see, correct or delete your personal information, or to stop its processing. Send your request to p2clgames@p2clgames.com and we will handle it and tell you the result within 10 days. We may ask for information needed to confirm that the request is yours. Information the law requires us to keep (such as payment records) may not be deleted until that period ends.
 
 ## Children
 
 Some P2CL games can be played by people of all ages, including children. P2CL does not ask children for personally identifiable information such as their name, contact details or location.
 The Google Play version of Animal Block Jam is intended for users aged 13 and over, and we do not knowingly collect information from children under 13. In our other Google Play games and in the ONE store versions, ads are requested with child-directed settings, so only ads rated for general audiences are shown, without personalized ads. The identifiers stored on our game server are used only to run the game, such as saving progress and checking payments, and never for ads or for building user profiles.
-If we learn that a child's personal information has been collected in a way this policy does not allow, we will delete it from our servers immediately. If you are a parent or guardian and you know that your child has provided us with personal information, please contact us at p2clgames@gmail.com so that we can take the necessary action.
+If we learn that a child's personal information has been collected in a way this policy does not allow, we will delete it from our servers immediately. If you are a parent or guardian and you know that your child has provided us with personal information, please contact us at p2clgames@p2clgames.com so that we can take the necessary action.
 
 ## Security
 
@@ -150,7 +150,7 @@ By using the Application, you consent to the processing of your information as s
 
 ## Contact Us
 
-If you have any questions about using the Application or about our information practices, please contact us at p2clgames@gmail.com.
+If you have any questions about using the Application or about our information practices, please contact us at p2clgames@p2clgames.com.
 
 - Privacy officer: Representative, P2CLGames
-- Contact: p2clgames@gmail.com
+- Contact: p2clgames@p2clgames.com

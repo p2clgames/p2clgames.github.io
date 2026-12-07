@@ -109,7 +109,7 @@
 ④ 이용약관에 관한 문의는 아래 고객지원 이메일을 통해 접수할 수 있습니다.
 
 - 운영자: P2CLGames
-- 이메일: p2clgames@gmail.com
+- 이메일: p2clgames@p2clgames.com
 
 ---
 
@@ -196,7 +196,7 @@
 ④ 환불 관련 문의는 아래 고객지원 이메일을 통해 접수할 수 있습니다.
 
 - 운영자 P2CLGames
-- 이메일 p2clgames@gmail.com
+- 이메일 p2clgames@p2clgames.com
 
 ---
 
